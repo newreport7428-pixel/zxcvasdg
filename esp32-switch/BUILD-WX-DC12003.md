@@ -78,6 +78,8 @@
 
 ## 3. วิธีประกอบแบบซ้อน (ไม่ต้องทำ PCB ใหม่)
 
+![ก้อนเดียว](images/one-block.png)
+
 ![วิธีประกอบ](images/assembly.png)
 
 ![ลายวงจร PCB](images/pcb.png)
