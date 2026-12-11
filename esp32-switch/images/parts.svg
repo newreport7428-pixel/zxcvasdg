@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1050" viewBox="0 0 1440 1050" font-family="Loma, sans-serif">
+<style>.t{font-size:15px;fill:#333}.tb{font-size:19px;font-weight:bold;fill:#111}.ts{font-size:13px;fill:#555}.pin{font-size:13px;fill:#222}.k{font-size:13px;fill:#1565c0}</style>
+<rect width="100%" height="100%" fill="#fff"/>
+<text x="720" y="40" text-anchor="middle" font-size="28" font-weight="bold">ชิ้นส่วนที่ใช้ทั้งหมด (ภาพวาด + ขา)</text>
+<g transform="translate(20,60)">
+<rect width="272" height="450" rx="12" fill="#e8f5e9" stroke="#bbb" stroke-width="2"/>
+<text x="14" y="30" class="tb">1. WX-DC12003</text>
+<text x="14" y="52" class="ts">โมดูลจ่ายไฟ AC→DC 5V (isolated)</text>
+<rect x="186" y="410" width="74" height="24" rx="12" fill="#2e7d32"/><text x="223" y="427" text-anchor="middle" font-size="13" fill="#fff">มีแล้ว</text>
+<g transform="translate(0,62)"><rect x="40" y="20" width="190" height="150" rx="6" fill="#1976d2" stroke="#0d47a1" stroke-width="2"/>
+<rect x="95" y="45" width="80" height="60" fill="#fdd835" stroke="#c6a700"/><text x="135" y="80" text-anchor="middle" font-size="12">หม้อแปลง</text>
+<circle cx="60" cy="38" r="5" fill="#ccc"/><circle cx="82" cy="38" r="5" fill="#ccc"/><text x="56" y="62" font-size="10" fill="#fff">DC310V</text>
+<g fill="#ccc" stroke="#888"><rect x="50" y="170" width="16" height="26"/><rect x="85" y="170" width="16" height="26"/><rect x="175" y="170" width="16" height="26"/><rect x="205" y="170" width="16" height="26"/></g>
+<text x="58" y="215" text-anchor="middle" class="pin" fill="#d32f2f" style="fill:#d32f2f">L</text><text x="93" y="215" text-anchor="middle" class="pin" style="fill:#1565c0">N</text>
+<text x="183" y="215" text-anchor="middle" class="pin" style="fill:#c62828">+5V</text><text x="213" y="215" text-anchor="middle" class="pin">GND</text></g>
+<text x="14" y="322" class="t">• ขนาด ~24×21 มม.</text>
+<text x="14" y="344" class="t">• ห้ามแตะแพด DC310V</text>
+<text x="14" y="366" class="t">• ไฟออก 5V (วัดแล้ว)</text>
+<text x="14" y="436" class="k">ค้นหา: WX-DC12003</text>
+</g>
+<g transform="translate(304,60)">
+<rect width="272" height="450" rx="12" fill="#e8f5e9" stroke="#bbb" stroke-width="2"/>
+<text x="14" y="30" class="tb">2. ESP32-C3 SuperMini</text>
+<text x="14" y="52" class="ts">บอร์ด Wi-Fi + BLE</text>
+<rect x="186" y="410" width="74" height="24" rx="12" fill="#2e7d32"/><text x="223" y="427" text-anchor="middle" font-size="13" fill="#fff">มีแล้ว</text>
+<g transform="translate(0,62)"><rect x="70" y="10" width="130" height="200" rx="8" fill="#212121"/><rect x="113" y="0" width="44" height="22" rx="5" fill="#9e9e9e"/><text x="135" y="40" text-anchor="middle" font-size="11" fill="#bbb">USB-C</text><circle cx="80" cy="58" r="5" fill="#d4a017"/><circle cx="190" cy="58" r="5" fill="#d4a017"/><text x="62" y="63" text-anchor="end" class="pin" style="fill:#2e7d32;font-weight:bold">5V</text><text x="208" y="63" class="pin" style="fill:#2e7d32;font-weight:bold">5</text><circle cx="80" cy="77" r="5" fill="#d4a017"/><circle cx="190" cy="77" r="5" fill="#d4a017"/><text x="62" y="82" text-anchor="end" class="pin" style="fill:#2e7d32;font-weight:bold">G</text><text x="208" y="82" class="pin">6</text><circle cx="80" cy="96" r="5" fill="#d4a017"/><circle cx="190" cy="96" r="5" fill="#d4a017"/><text x="62" y="101" text-anchor="end" class="pin">3.3</text><text x="208" y="101" class="pin">7</text><circle cx="80" cy="115" r="5" fill="#d4a017"/><circle cx="190" cy="115" r="5" fill="#d4a017"/><text x="62" y="120" text-anchor="end" class="pin" style="fill:#2e7d32;font-weight:bold">4</text><text x="208" y="120" class="pin">8</text><circle cx="80" cy="134" r="5" fill="#d4a017"/><circle cx="190" cy="134" r="5" fill="#d4a017"/><text x="62" y="139" text-anchor="end" class="pin">3</text><text x="208" y="139" class="pin">9</text><circle cx="80" cy="153" r="5" fill="#d4a017"/><circle cx="190" cy="153" r="5" fill="#d4a017"/><text x="62" y="158" text-anchor="end" class="pin">2</text><text x="208" y="158" class="pin">10</text><circle cx="80" cy="172" r="5" fill="#d4a017"/><circle cx="190" cy="172" r="5" fill="#d4a017"/><text x="62" y="177" text-anchor="end" class="pin">1</text><text x="208" y="177" class="pin">20</text><circle cx="80" cy="191" r="5" fill="#d4a017"/><circle cx="190" cy="191" r="5" fill="#d4a017"/><text x="62" y="196" text-anchor="end" class="pin">0</text><text x="208" y="196" class="pin">21</text><text x="135" y="140" text-anchor="middle" font-size="13" fill="#fff">ESP32-C3</text></g>
+<text x="14" y="322" class="t">• ขนาด 22.5×18 มม.</text>
+<text x="14" y="344" class="t">• ใช้ขา 5V, G, 4, 5 (สีเขียว)</text>
+<text x="14" y="366" class="t">• LED ในตัว = ขา 8</text>
+<text x="14" y="436" class="k">ค้นหา: ESP32-C3 SuperMini</text>
+</g>
+<g transform="translate(588,60)">
+<rect width="272" height="450" rx="12" fill="#fafafa" stroke="#bbb" stroke-width="2"/>
+<text x="14" y="30" class="tb">3. MOC3063</text>
+<text x="14" y="52" class="ts">Opto-triac zero-cross 600V, DIP-6</text>
+<g transform="translate(0,62)"><rect x="80" y="40" width="110" height="130" rx="6" fill="#333"/><circle cx="96" cy="58" r="6" fill="#555"/>
+<text x="135" y="110" text-anchor="middle" font-size="15" fill="#fff">MOC3063</text><rect x="60" y="65" width="20" height="10" fill="#bbb"/><text x="88" y="75" font-size="12" fill="#fff">1</text><text x="56" y="75" text-anchor="end" font-size="11" fill="#2e7d32">R1</text><rect x="60" y="107" width="20" height="10" fill="#bbb"/><text x="88" y="117" font-size="12" fill="#fff">2</text><text x="56" y="117" text-anchor="end" font-size="11" fill="#2e7d32">GND</text><rect x="60" y="149" width="20" height="10" fill="#bbb"/><text x="88" y="159" font-size="12" fill="#fff">3</text><text x="56" y="159" text-anchor="end" font-size="11" fill="#2e7d32">—</text><rect x="190" y="65" width="20" height="10" fill="#bbb"/><text x="176" y="75" font-size="12" fill="#fff">6</text><text x="214" y="75" font-size="11" fill="#c62828">R2</text><rect x="190" y="107" width="20" height="10" fill="#bbb"/><text x="176" y="117" font-size="12" fill="#fff">5</text><text x="214" y="117" font-size="11" fill="#c62828">ห้ามต่อ</text><rect x="190" y="149" width="20" height="10" fill="#bbb"/><text x="176" y="159" font-size="12" fill="#fff">4</text><text x="214" y="159" font-size="11" fill="#c62828">G triac</text><text x="135" y="200" text-anchor="middle" class="ts">ขา 1-3 ฝั่งไฟต่ำ │ ขา 4-6 ฝั่ง 220V</text></g>
+<text x="14" y="322" class="t">• ตัวแยกไฟ ESP32 ↔ 220V</text>
+<text x="14" y="344" class="t">• ใช้ MOC3062/3043 แทนได้</text>
+<text x="14" y="366" class="t">• ห้ามใช้ MOC3021 (ไม่ zero-cross)</text>
+<text x="14" y="436" class="k">ค้นหา: MOC3063</text>
+</g>
+<g transform="translate(872,60)">
+<rect width="272" height="450" rx="12" fill="#fafafa" stroke="#bbb" stroke-width="2"/>
+<text x="14" y="30" class="tb">4. BT131-600</text>
+<text x="14" y="52" class="ts">TRIAC 1A 600V, TO-92</text>
+<g transform="translate(0,62)"><path d="M95 40 H175 V120 H95 Z" fill="#333"/><path d="M95 40 Q135 20 175 40" fill="#333"/>
+<text x="135" y="85" text-anchor="middle" font-size="13" fill="#fff">BT131</text><text x="135" y="103" text-anchor="middle" font-size="11" fill="#fff">-600</text>
+<g stroke="#999" stroke-width="5"><line x1="110" y1="120" x2="110" y2="190"/><line x1="135" y1="120" x2="135" y2="190"/><line x1="160" y1="120" x2="160" y2="190"/></g>
+<text x="110" y="210" text-anchor="middle" class="pin">1</text><text x="135" y="210" text-anchor="middle" class="pin">2</text><text x="160" y="210" text-anchor="middle" class="pin">3</text>
+<text x="110" y="228" text-anchor="middle" font-size="11" fill="#c62828">MT2</text><text x="135" y="228" text-anchor="middle" font-size="11" fill="#ef6c00">G</text><text x="160" y="228" text-anchor="middle" font-size="11" fill="#c62828">MT1</text>
+<text x="135" y="15" text-anchor="middle" class="ts">(มองด้านหน้าที่มีตัวหนังสือ)</text></g>
+<text x="14" y="322" class="t">• หลอดรวม ≤ 150W</text>
+<text x="14" y="344" class="t">• ⚠ เช็คขาจากดาต้าชีตของร้าน</text>
+<text x="14" y="366" class="t">• แทนได้: Z0109MA, BT134-600</text>
+<text x="14" y="436" class="k">ค้นหา: BT131-600</text>
+</g>
+<g transform="translate(1156,60)">
+<rect width="272" height="450" rx="12" fill="#fafafa" stroke="#bbb" stroke-width="2"/>
+<text x="14" y="30" class="tb">5. ฟิวส์ T2A 250V</text>
+<text x="14" y="52" class="ts">ชนิดขาดช้า (slow-blow)</text>
+<g transform="translate(0,62)"><rect x="70" y="70" width="130" height="50" rx="25" fill="#e0e0e0" stroke="#999" stroke-width="2"/><line x1="80" y1="95" x2="190" y2="95" stroke="#777" stroke-width="2"/>
+<line x1="30" y1="95" x2="70" y2="95" stroke="#999" stroke-width="4"/><line x1="200" y1="95" x2="240" y2="95" stroke="#999" stroke-width="4"/>
+<text x="135" y="60" text-anchor="middle" class="ts">ฟิวส์หลอดแก้วจิ๋ว 3.6×10 มม. (มีขา)</text>
+<rect x="105" y="150" width="60" height="50" rx="6" fill="#d32f2f"/><text x="135" y="180" text-anchor="middle" font-size="12" fill="#fff">T2A</text>
+<line x1="125" y1="200" x2="125" y2="225" stroke="#999" stroke-width="3"/><line x1="145" y1="200" x2="145" y2="225" stroke="#999" stroke-width="3"/>
+<text x="185" y="185" class="ts">หรือ TR5</text></g>
+<text x="14" y="322" class="t">• ต่อที่สาย L ก่อนเข้าทุกอย่าง</text>
+<text x="14" y="344" class="t">• 2A ขาดช้า (T)</text>
+<text x="14" y="366" class="t">• ป้องกันไฟลัดวงจร</text>
+<text x="14" y="436" class="k">ค้นหา: ฟิวส์ 3.6x10 2A มีขา</text>
+</g>
+<g transform="translate(20,525)">
+<rect width="272" height="450" rx="12" fill="#fafafa" stroke="#bbb" stroke-width="2"/>
+<text x="14" y="30" class="tb">6. ตัวต้านทาน</text>
+<text x="14" y="52" class="ts">1/4W (R2 ใช้ 1/2W)</text>
+<g transform="translate(0,62)"><line x1="30" y1="30" x2="240" y2="30" stroke="#999" stroke-width="3"/><rect x="85" y="18" width="100" height="24" rx="10" fill="#e8d3a8" stroke="#b39b6b"/><rect x="100" y="18" width="8" height="24" fill="#d32f2f"/><rect x="118" y="18" width="8" height="24" fill="#d32f2f"/><rect x="136" y="18" width="8" height="24" fill="#6d4c41"/><rect x="166" y="18" width="8" height="24" fill="#d4af37"/><text x="30" y="12" class="pin" font-weight="bold">R1 220Ω</text><text x="240" y="12" text-anchor="end" font-size="11" fill="#666">GPIO5→MOC</text><line x1="30" y1="85" x2="240" y2="85" stroke="#999" stroke-width="3"/><rect x="85" y="73" width="100" height="24" rx="10" fill="#e8d3a8" stroke="#b39b6b"/><rect x="100" y="73" width="8" height="24" fill="#ff9800"/><rect x="118" y="73" width="8" height="24" fill="#1e88e5"/><rect x="136" y="73" width="8" height="24" fill="#6d4c41"/><rect x="166" y="73" width="8" height="24" fill="#d4af37"/><text x="30" y="67" class="pin" font-weight="bold">R2 360Ω (½W)</text><text x="240" y="67" text-anchor="end" font-size="11" fill="#666">MOC→L</text><line x1="30" y1="140" x2="240" y2="140" stroke="#999" stroke-width="3"/><rect x="85" y="128" width="100" height="24" rx="10" fill="#e8d3a8" stroke="#b39b6b"/><rect x="100" y="128" width="8" height="24" fill="#ff9800"/><rect x="118" y="128" width="8" height="24" fill="#ff9800"/><rect x="136" y="128" width="8" height="24" fill="#6d4c41"/><rect x="166" y="128" width="8" height="24" fill="#d4af37"/><text x="30" y="122" class="pin" font-weight="bold">R3 330Ω</text><text x="240" y="122" text-anchor="end" font-size="11" fill="#666">G↔MT1</text><line x1="30" y1="195" x2="240" y2="195" stroke="#999" stroke-width="3"/><rect x="85" y="183" width="100" height="24" rx="10" fill="#e8d3a8" stroke="#b39b6b"/><rect x="100" y="183" width="8" height="24" fill="#6d4c41"/><rect x="118" y="183" width="8" height="24" fill="#000"/><rect x="136" y="183" width="8" height="24" fill="#d32f2f"/><rect x="166" y="183" width="8" height="24" fill="#d4af37"/><text x="30" y="177" class="pin" font-weight="bold">R4 1kΩ</text><text x="240" y="177" text-anchor="end" font-size="11" fill="#666">SW→GPIO4</text></g>
+<text x="14" y="322" class="t">• 220Ω แดง-แดง-น้ำตาล</text>
+<text x="14" y="344" class="t">• 360Ω ส้ม-ฟ้า-น้ำตาล</text>
+<text x="14" y="366" class="t">• 330Ω ส้ม-ส้ม-น้ำตาล</text>
+<text x="14" y="388" class="t">• 1k น้ำตาล-ดำ-แดง</text>
+<text x="14" y="436" class="k">ค้นหา: ตัวต้านทาน 1/4W ชุด</text>
+</g>
+<g transform="translate(304,525)">
+<rect width="272" height="450" rx="12" fill="#fafafa" stroke="#bbb" stroke-width="2"/>
+<text x="14" y="30" class="tb">7. C1 100nF</text>
+<text x="14" y="52" class="ts">ตัวเก็บประจุเซรามิก "104"</text>
+<g transform="translate(0,62)"><ellipse cx="135" cy="90" rx="45" ry="40" fill="#f9a825"/><text x="135" y="96" text-anchor="middle" font-size="18">104</text>
+<line x1="120" y1="128" x2="120" y2="200" stroke="#999" stroke-width="3"/><line x1="150" y1="128" x2="150" y2="200" stroke="#999" stroke-width="3"/>
+<text x="135" y="225" text-anchor="middle" class="ts">ไม่มีขั้ว ใส่ทางไหนก็ได้</text></g>
+<text x="14" y="322" class="t">• ต่อ GPIO4 ลง GND</text>
+<text x="14" y="344" class="t">• กันสัญญาณรบกวนสายสวิตช์</text>
+<text x="14" y="436" class="k">ค้นหา: ตัวเก็บประจุ 104 เซรามิก</text>
+</g>
+<g transform="translate(588,525)">
+<rect width="272" height="450" rx="12" fill="#fafafa" stroke="#bbb" stroke-width="2"/>
+<text x="14" y="30" class="tb">8. วัสดุประกอบ</text>
+<text x="14" y="52" class="ts">ฉนวน + บอร์ด</text>
+<g transform="translate(0,62)"><rect x="20" y="15" width="110" height="80" fill="#c8a165" stroke="#8d6e3f"/><circle cx="32" cy="30" r="3.5" fill="#d4a017" stroke="#6d4c41"/><circle cx="32" cy="47" r="3.5" fill="#d4a017" stroke="#6d4c41"/><circle cx="32" cy="64" r="3.5" fill="#d4a017" stroke="#6d4c41"/><circle cx="32" cy="81" r="3.5" fill="#d4a017" stroke="#6d4c41"/><circle cx="49" cy="30" r="3.5" fill="#d4a017" stroke="#6d4c41"/><circle cx="49" cy="47" r="3.5" fill="#d4a017" stroke="#6d4c41"/><circle cx="49" cy="64" r="3.5" fill="#d4a017" stroke="#6d4c41"/><circle cx="49" cy="81" r="3.5" fill="#d4a017" stroke="#6d4c41"/><circle cx="66" cy="30" r="3.5" fill="#d4a017" stroke="#6d4c41"/><circle cx="66" cy="47" r="3.5" fill="#d4a017" stroke="#6d4c41"/><circle cx="66" cy="64" r="3.5" fill="#d4a017" stroke="#6d4c41"/><circle cx="66" cy="81" r="3.5" fill="#d4a017" stroke="#6d4c41"/><circle cx="83" cy="30" r="3.5" fill="#d4a017" stroke="#6d4c41"/><circle cx="83" cy="47" r="3.5" fill="#d4a017" stroke="#6d4c41"/><circle cx="83" cy="64" r="3.5" fill="#d4a017" stroke="#6d4c41"/><circle cx="83" cy="81" r="3.5" fill="#d4a017" stroke="#6d4c41"/><circle cx="100" cy="30" r="3.5" fill="#d4a017" stroke="#6d4c41"/><circle cx="100" cy="47" r="3.5" fill="#d4a017" stroke="#6d4c41"/><circle cx="100" cy="64" r="3.5" fill="#d4a017" stroke="#6d4c41"/><circle cx="100" cy="81" r="3.5" fill="#d4a017" stroke="#6d4c41"/><circle cx="117" cy="30" r="3.5" fill="#d4a017" stroke="#6d4c41"/><circle cx="117" cy="47" r="3.5" fill="#d4a017" stroke="#6d4c41"/><circle cx="117" cy="64" r="3.5" fill="#d4a017" stroke="#6d4c41"/><circle cx="117" cy="81" r="3.5" fill="#d4a017" stroke="#6d4c41"/><text x="75" y="112" text-anchor="middle" class="ts">บอร์ดไข่ปลา</text><circle cx="200" cy="55" r="40" fill="#ff8f00" opacity=".85"/><circle cx="200" cy="55" r="15" fill="#fff"/><text x="200" y="112" text-anchor="middle" class="ts">เทป Kapton</text><rect x="40" y="140" width="190" height="60" rx="10" fill="#e3f2fd" stroke="#90caf9" stroke-width="3" opacity=".9"/><text x="135" y="175" text-anchor="middle" class="ts">ท่อหดใส Ø25–30 มม.</text></g>
+<text x="14" y="322" class="t">• Kapton กั้น 220V (2 ชั้น)</text>
+<text x="14" y="344" class="t">• เทปโฟมกาว 2 หน้า 1 มม.</text>
+<text x="14" y="366" class="t">• ท่อหดหุ้มทั้งก้อน</text>
+<text x="14" y="436" class="k">ค้นหา: เทป Kapton / ท่อหดใส</text>
+</g>
+<g transform="translate(872,525)">
+<rect width="272" height="450" rx="12" fill="#fafafa" stroke="#bbb" stroke-width="2"/>
+<text x="14" y="30" class="tb">9. สายไฟ 6 เส้น</text>
+<text x="14" y="52" class="ts">0.75 มม.² สายอ่อน ยาว ~15 ซม.</text>
+<g transform="translate(0,62)"><line x1="30" y1="20" x2="190" y2="20" stroke="#8d6e3f" stroke-width="9" stroke-linecap="round"/><line x1="190" y1="20" x2="210" y2="20" stroke="#c87533" stroke-width="5"/><text x="218" y="25" class="pin">L</text><line x1="30" y1="54" x2="190" y2="54" stroke="#1565c0" stroke-width="9" stroke-linecap="round"/><line x1="190" y1="54" x2="210" y2="54" stroke="#c87533" stroke-width="5"/><text x="218" y="59" class="pin">N</text><line x1="30" y1="88" x2="190" y2="88" stroke="#d32f2f" stroke-width="9" stroke-linecap="round"/><line x1="190" y1="88" x2="210" y2="88" stroke="#c87533" stroke-width="5"/><text x="218" y="93" class="pin">LAMP-L</text><line x1="30" y1="122" x2="190" y2="122" stroke="#64b5f6" stroke-width="9" stroke-linecap="round"/><line x1="190" y1="122" x2="210" y2="122" stroke="#c87533" stroke-width="5"/><text x="218" y="127" class="pin">LAMP-N</text><line x1="30" y1="156" x2="190" y2="156" stroke="#2e7d32" stroke-width="9" stroke-linecap="round"/><line x1="190" y1="156" x2="210" y2="156" stroke="#c87533" stroke-width="5"/><text x="218" y="161" class="pin">SW-1</text><line x1="30" y1="190" x2="190" y2="190" stroke="#222" stroke-width="9" stroke-linecap="round"/><line x1="190" y1="190" x2="210" y2="190" stroke="#c87533" stroke-width="5"/><text x="218" y="195" class="pin">SW-2</text></g>
+<text x="14" y="322" class="t">• ใช้สีต่างกันกันต่อผิด</text>
+<text x="14" y="344" class="t">• ต่อกับสายบ้านด้วย Wago 221</text>
+<text x="14" y="366" class="t">• SW-1/SW-2 เป็นไฟต่ำ</text>
+<text x="14" y="436" class="k">ค้นหา: สายไฟอ่อน 0.75 / Wago 221</text>
+</g>
+<g transform="translate(1156,525)">
+<rect width="272" height="450" rx="12" fill="#fafafa" stroke="#bbb" stroke-width="2"/>
+<text x="14" y="30" class="tb">10. วาริสเตอร์ (ไม่บังคับ)</text>
+<text x="14" y="52" class="ts">MOV 10D471K</text>
+<g transform="translate(0,62)"><circle cx="135" cy="85" r="50" fill="#1565c0"/><text x="135" y="82" text-anchor="middle" font-size="16" fill="#fff">10D</text><text x="135" y="102" text-anchor="middle" font-size="16" fill="#fff">471K</text>
+<line x1="120" y1="135" x2="120" y2="205" stroke="#999" stroke-width="3"/><line x1="150" y1="135" x2="150" y2="205" stroke="#999" stroke-width="3"/>
+<text x="135" y="228" text-anchor="middle" class="ts">คร่อม L–N หลังฟิวส์</text></g>
+<text x="14" y="322" class="t">• กันไฟกระชาก/ฟ้าผ่าใกล้</text>
+<text x="14" y="344" class="t">• ช่วยให้ WX อายุยืน</text>
+<text x="14" y="436" class="k">ค้นหา: วาริสเตอร์ 10D471</text>
+</g>
+</svg>

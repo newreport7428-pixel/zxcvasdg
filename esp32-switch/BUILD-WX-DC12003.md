@@ -70,6 +70,12 @@
 
 ## 3. วิธีประกอบแบบซ้อน (ไม่ต้องทำ PCB ใหม่)
 
+![วิธีประกอบ](images/assembly.png)
+
+![ลายวงจร PCB](images/pcb.png)
+
+รายการซื้อ + ลิงก์ Shopee/Lazada: [BUY.md](BUY.md)
+
 ```
  มุมมองด้านข้าง
 

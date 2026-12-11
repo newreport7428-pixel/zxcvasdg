@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="30.599999999999998mm" height="22.98mm" viewBox="0 0 306.0 229.8"><rect x="10" y="10" width="286.0" height="209.8" rx="10" fill="#fff" stroke="#333" stroke-width="2"/>
+<rect x="84.5" y="59.02" width="10" height="86.35999999999999" fill="#fff" stroke="#999"/>
+<polyline points="127.6,76.8 127.6,51.400000000000006" fill="none" stroke="#000" stroke-width="16.0" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="153.0,26.0 229.20000000000002,26.0 229.20000000000002,51.400000000000006 229.20000000000002,102.2" fill="none" stroke="#000" stroke-width="16.0" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="229.20000000000002,76.8 280.0,76.8" fill="none" stroke="#000" stroke-width="16.0" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="127.6,127.6 229.20000000000002,127.6" fill="none" stroke="#000" stroke-width="16.0" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="153.0,127.6 153.0,203.8" fill="none" stroke="#000" stroke-width="16.0" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="229.20000000000002,153.0 254.60000000000002,153.0 280.0,153.0" fill="none" stroke="#000" stroke-width="16.0" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="254.60000000000002,153.0 254.60000000000002,203.8" fill="none" stroke="#000" stroke-width="16.0" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="26.0,76.8 51.400000000000006,76.8" fill="none" stroke="#000" stroke-width="16.0" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="26.0,102.2 51.400000000000006,102.2" fill="none" stroke="#000" stroke-width="16.0" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="26.0" cy="76.8" r="10.0" fill="#000"/><circle cx="26.0" cy="76.8" r="4.5" fill="#222"/>
+<circle cx="26.0" cy="102.2" r="10.0" fill="#000"/><circle cx="26.0" cy="102.2" r="4.5" fill="#222"/>
+<circle cx="51.400000000000006" cy="76.8" r="10.0" fill="#000"/><circle cx="51.400000000000006" cy="76.8" r="4.5" fill="#222"/>
+<circle cx="51.400000000000006" cy="102.2" r="10.0" fill="#000"/><circle cx="51.400000000000006" cy="102.2" r="4.5" fill="#222"/>
+<circle cx="51.400000000000006" cy="127.6" r="10.0" fill="#000"/><circle cx="51.400000000000006" cy="127.6" r="4.5" fill="#222"/>
+<circle cx="127.6" cy="76.8" r="10.0" fill="#000"/><circle cx="127.6" cy="76.8" r="4.5" fill="#222"/>
+<circle cx="127.6" cy="102.2" r="10.0" fill="#000"/><circle cx="127.6" cy="102.2" r="4.5" fill="#222"/>
+<circle cx="127.6" cy="127.6" r="10.0" fill="#000"/><circle cx="127.6" cy="127.6" r="4.5" fill="#222"/>
+<circle cx="127.6" cy="51.400000000000006" r="10.0" fill="#000"/><circle cx="127.6" cy="51.400000000000006" r="4.5" fill="#222"/>
+<circle cx="229.20000000000002" cy="51.400000000000006" r="10.0" fill="#000"/><circle cx="229.20000000000002" cy="51.400000000000006" r="4.5" fill="#222"/>
+<circle cx="153.0" cy="26.0" r="10.0" fill="#000"/><circle cx="153.0" cy="26.0" r="4.5" fill="#222"/>
+<circle cx="280.0" cy="26.0" r="10.0" fill="#000"/><circle cx="280.0" cy="26.0" r="4.5" fill="#222"/>
+<circle cx="229.20000000000002" cy="102.2" r="10.0" fill="#000"/><circle cx="229.20000000000002" cy="102.2" r="4.5" fill="#222"/>
+<circle cx="229.20000000000002" cy="127.6" r="10.0" fill="#000"/><circle cx="229.20000000000002" cy="127.6" r="4.5" fill="#222"/>
+<circle cx="229.20000000000002" cy="153.0" r="10.0" fill="#000"/><circle cx="229.20000000000002" cy="153.0" r="4.5" fill="#222"/>
+<circle cx="153.0" cy="203.8" r="10.0" fill="#000"/><circle cx="153.0" cy="203.8" r="4.5" fill="#222"/>
+<circle cx="254.60000000000002" cy="203.8" r="10.0" fill="#000"/><circle cx="254.60000000000002" cy="203.8" r="4.5" fill="#222"/>
+<circle cx="280.0" cy="76.8" r="10.0" fill="#000"/><circle cx="280.0" cy="76.8" r="4.5" fill="#222"/>
+<circle cx="280.0" cy="153.0" r="10.0" fill="#000"/><circle cx="280.0" cy="153.0" r="4.5" fill="#222"/></svg>
