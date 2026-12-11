@@ -27,6 +27,23 @@
 
 ค่าชิ้นส่วนที่ต้องซื้อเพิ่ม (ไม่รวมของที่มีแล้ว) ประมาณ **100–200 บาท** ส่วนใหญ่เป็นค่าวัสดุสิ้นเปลือง (เทป ท่อหด) ที่ใช้ทำได้หลายตัว
 
+## ถ้าทำแบบ SMD กัดลายเอง (แทน MOC/TRIAC/R ขาเสียบ)
+
+| ชิ้นส่วน | ใช้ทำ | Shopee | Lazada |
+|---|---|---|---|
+| MOC3063S-TA1 / MOC3063SM (SMD) | opto-triac SMD-6 | [ค้นหา](https://shopee.co.th/search?keyword=MOC3063+SMD) | [ค้นหา](https://www.lazada.co.th/catalog/?q=MOC3063+SMD) |
+| Z0109MN หรือ BT134W-600 (SOT-223) | TRIAC SMD 1A | [ค้นหา](https://shopee.co.th/search?keyword=Z0109MN) | [ค้นหา](https://www.lazada.co.th/catalog/?q=Z0109MN) |
+| ฟิวส์ SMD 2410 T2A (slow blow) | ฟิวส์ SMD | [ค้นหา](https://shopee.co.th/search?keyword=SMD+fuse+2410+2A) | [ค้นหา](https://www.lazada.co.th/catalog/?q=SMD+fuse+2410+2A) |
+| ตัวต้านทาน 1206 ชุดรวม | R1 220, R2 360, R3 330, R4 1k | [ค้นหา](https://shopee.co.th/search?keyword=resistor+1206+kit) | [ค้นหา](https://www.lazada.co.th/catalog/?q=resistor+1206+kit) |
+| ตัวเก็บประจุ 0805/1206 100nF | C1 | [ค้นหา](https://shopee.co.th/search?keyword=capacitor+1206+100nF) | [ค้นหา](https://www.lazada.co.th/catalog/?q=capacitor+1206+100nF) |
+| แผ่นปริ้นทองแดงหน้าเดียว | กัดลาย | [ค้นหา](https://shopee.co.th/search?keyword=copper+clad+board+single+side) | [ค้นหา](https://www.lazada.co.th/catalog/?q=copper+clad+board+single+side) |
+| เฟอร์ริกคลอไรด์ | น้ำยากัดปริ้น | [ค้นหา](https://shopee.co.th/search?keyword=ferric+chloride) | [ค้นหา](https://www.lazada.co.th/catalog/?q=ferric+chloride) |
+| กระดาษรีดลาย / กระดาษมัน | toner transfer | [ค้นหา](https://shopee.co.th/search?keyword=toner+transfer+paper+PCB) | [ค้นหา](https://www.lazada.co.th/catalog/?q=toner+transfer+paper+PCB) |
+| ฟลักซ์ + ตะกั่วเส้นเล็ก 0.5 มม. | บัดกรี SMD | [ค้นหา](https://shopee.co.th/search?keyword=flux+paste+solder+0.5mm) | [ค้นหา](https://www.lazada.co.th/catalog/?q=flux+paste+solder+0.5mm) |
+| น้ำยาเคลือบปริ้น | กันชื้น | [ค้นหา](https://shopee.co.th/search?keyword=PCB+conformal+coating) | [ค้นหา](https://www.lazada.co.th/catalog/?q=PCB+conformal+coating) |
+
+* TRIAC SOT-223 (Z0109MN / BT134W-600) ขา: **1 = MT1, 2 = MT2, 3 = G, แท็บ = MT2** — ตรวจกับดาต้าชีตของตัวที่ได้
+
 ## วิธีเลือกให้ถูก
 * **MOC3063** — ต้องเป็น 306x (zero-cross, 600V) อย่าซื้อ MOC3021/3023 (ไม่มี zero-cross) ถ้าหาไม่ได้ใช้ MOC3062 / MOC3043 แทน
 * **BT131-600** — ตัว TO-92 เล็กๆ ขาสามขา, ต้องเป็น "-600" (600V) หาไม่ได้ใช้ **BT134-600** (ตัวใหญ่ขึ้น) หรือ **Z0109MA**
@@ -37,4 +54,6 @@
 ## รูปประกอบ
 * ผังวงจร: [images/wiring.png](images/wiring.png)
 * วิธีประกอบ: [images/assembly.png](images/assembly.png)
-* ลายวงจร PCB: [images/pcb.png](images/pcb.png) — ไฟล์พิมพ์ขนาดจริง 1:1 [images/pcb-print-1to1.svg](images/pcb-print-1to1.svg)
+* ลายวงจร PCB SMD: [images/pcb-smd.png](images/pcb-smd.png)
+* L หรือ N: [images/wiring-cases.png](images/wiring-cases.png)
+* ลายวงจร PCB ขาเสียบ: [images/pcb.png](images/pcb.png) — ไฟล์พิมพ์ขนาดจริง 1:1 [images/pcb-print-1to1.svg](images/pcb-print-1to1.svg)

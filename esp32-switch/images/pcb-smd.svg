@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1000" viewBox="0 0 1440 1000" font-family="Loma, sans-serif"><rect width="100%" height="100%" fill="#fff"/>
+<text x="720" y="42" text-anchor="middle" font-size="28" font-weight="bold">PCB แบบ SMD ชั้นเดียว (กัดลายเอง) — 25 × 18.5 มม.</text>
+<text x="60" y="92" font-size="20" font-weight="bold">ก. ลายทองแดง + ตำแหน่งชิ้นส่วน (มองด้านทองแดง = ด้านที่วาง SMD)</text>
+<rect x="110" y="150" width="550.0" height="407.0" fill="#2e5e2e" stroke="#333" stroke-width="2"/>
+<polyline points="209.0,293.0 143.0,293.0 143.0,326.0" fill="none" stroke="#e0b040" stroke-width="13.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="143.0,389.8 143.0,508.6" fill="none" stroke="#e0b040" stroke-width="13.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="209.0,348.88 209.0,404.76 211.2,508.6" fill="none" stroke="#e0b040" stroke-width="13.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="539.0,194.0 620.4,194.0" fill="none" stroke="#e0b040" stroke-width="26.4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="539.0,194.0 539.0,321.6" fill="none" stroke="#e0b040" stroke-width="26.4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="519.2,251.2 539.0,251.2" fill="none" stroke="#e0b040" stroke-width="17.6" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="418.0,293.0 418.0,251.2 453.2,251.2" fill="none" stroke="#e0b040" stroke-width="13.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="418.0,404.76 629.2,404.76 629.2,462.4 589.6,462.4" fill="none" stroke="#e0b040" stroke-width="13.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="589.6,462.4 589.6,519.6" fill="none" stroke="#e0b040" stroke-width="13.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="525.8,519.6 488.4,519.6 488.4,462.4" fill="none" stroke="#e0b040" stroke-width="22.0" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="488.4,519.6 431.2,519.6" fill="none" stroke="#e0b040" stroke-width="22.0" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="187.0" y="277.6" width="44.0" height="30.799999999999997" rx="4.4" fill="#e0b040"/>
+<rect x="187.0" y="333.48" width="44.0" height="30.799999999999997" rx="4.4" fill="#e0b040"/>
+<rect x="187.0" y="389.36" width="44.0" height="30.799999999999997" rx="4.4" fill="#e0b040"/>
+<rect x="396.0" y="277.6" width="44.0" height="30.799999999999997" rx="4.4" fill="#e0b040"/>
+<rect x="396.0" y="333.48" width="44.0" height="30.799999999999997" rx="4.4" fill="#e0b040"/>
+<rect x="396.0" y="389.36" width="44.0" height="30.799999999999997" rx="4.4" fill="#e0b040"/>
+<rect x="127.6" y="309.5" width="30.799999999999997" height="33.0" rx="4.4" fill="#e0b040"/>
+<rect x="127.6" y="373.3" width="30.799999999999997" height="33.0" rx="4.4" fill="#e0b040"/>
+<rect x="118.8" y="484.40000000000003" width="48.400000000000006" height="48.400000000000006" rx="4.4" fill="#e0b040"/>
+<rect x="187.0" y="484.40000000000003" width="48.400000000000006" height="48.400000000000006" rx="4.4" fill="#e0b040"/>
+<rect x="356.4" y="165.4" width="79.2" height="57.2" rx="4.4" fill="#e0b040"/>
+<rect x="517.0" y="165.4" width="44.0" height="57.2" rx="4.4" fill="#e0b040"/>
+<rect x="596.1999999999999" y="169.8" width="48.400000000000006" height="48.400000000000006" rx="4.4" fill="#e0b040"/>
+<rect x="437.8" y="232.5" width="30.799999999999997" height="37.4" rx="4.4" fill="#e0b040"/>
+<rect x="503.80000000000007" y="232.5" width="30.799999999999997" height="37.4" rx="4.4" fill="#e0b040"/>
+<rect x="499.4" y="295.20000000000005" width="79.2" height="52.8" rx="4.4" fill="#e0b040"/>
+<rect x="473.0" y="438.2" width="30.799999999999997" height="48.400000000000006" rx="4.4" fill="#e0b040"/>
+<rect x="574.2" y="438.2" width="30.799999999999997" height="48.400000000000006" rx="4.4" fill="#e0b040"/>
+<rect x="510.4" y="500.90000000000003" width="30.799999999999997" height="37.4" rx="4.4" fill="#e0b040"/>
+<rect x="574.2" y="500.90000000000003" width="30.799999999999997" height="37.4" rx="4.4" fill="#e0b040"/>
+<rect x="407.0" y="495.40000000000003" width="48.400000000000006" height="48.400000000000006" rx="4.4" fill="#e0b040"/>
+<rect x="302.5" y="260.0" width="22.0" height="176.0" fill="#fff" stroke="#999" stroke-width="1"/>
+<text x="396.0" y="140" text-anchor="middle" font-size="16" font-weight="bold" fill="#c62828">L เข้า (สายบ้าน)</text>
+<text x="620.4" y="140" text-anchor="middle" font-size="16" font-weight="bold" fill="#c62828">→ WX ขา L</text>
+<text x="431.2" y="581.0" text-anchor="middle" font-size="16" font-weight="bold" fill="#c62828">LAMP-L</text>
+<text x="143.0" y="581.0" text-anchor="middle" font-size="16" font-weight="bold" fill="#2e7d32">GPIO5</text>
+<text x="211.2" y="581.0" text-anchor="middle" font-size="16" font-weight="bold" fill="#222">GND</text>
+<rect x="239.8" y="264.4" width="147.39999999999998" height="169.4" rx="6.6" fill="#333" opacity=".85" stroke="#111"/>
+<text x="313.5" y="356.8" text-anchor="middle" font-size="22.0" font-weight="bold" fill="#fff">MOC3063S</text>
+<circle cx="255.2" cy="279.8" r="6.6" fill="#aaa"/>
+<rect x="127.6" y="334.8" width="30.800000000000004" height="46.19999999999999" rx="6.6" fill="#222" opacity=".85" stroke="#111"/>
+<text x="143.0" y="363.28999999999996" text-anchor="middle" font-size="15.399999999999999" font-weight="bold" fill="#fff">R1</text>
+<rect x="462.0" y="235.8" width="48.399999999999984" height="30.799999999999997" rx="6.6" fill="#222" opacity=".85" stroke="#111"/>
+<text x="486.20000000000005" y="256.59" text-anchor="middle" font-size="15.399999999999999" font-weight="bold" fill="#fff">R2</text>
+<rect x="534.6" y="504.20000000000005" width="46.19999999999995" height="30.79999999999997" rx="6.6" fill="#222" opacity=".85" stroke="#111"/>
+<text x="557.7" y="524.99" text-anchor="middle" font-size="15.399999999999999" font-weight="bold" fill="#fff">R3</text>
+<rect x="440.0" y="174.2" width="74.79999999999997" height="39.599999999999994" rx="6.6" fill="#eee" opacity=".85" stroke="#111"/>
+<text x="477.4" y="200.16" text-anchor="middle" font-size="17.6" font-weight="bold" fill="#111">F1 T2A</text>
+<rect x="468.6" y="350.2" width="140.79999999999995" height="90.19999999999999" rx="6.6" fill="#455a64" opacity=".85" stroke="#111"/>
+<text x="539.0" y="402.22999999999996" text-anchor="middle" font-size="19.8" font-weight="bold" fill="#fff">TRIAC</text>
+<text x="539.0" y="329.3" text-anchor="middle" font-size="16.5" fill="#000" font-weight="bold">MT2</text>
+<text x="488.4" y="470.09999999999997" text-anchor="middle" font-size="16.5" fill="#000" font-weight="bold">MT1</text>
+<text x="589.6" y="470.09999999999997" text-anchor="middle" font-size="16.5" fill="#000" font-weight="bold">G</text>
+<text x="209.0" y="299.6" text-anchor="middle" font-size="18.7" fill="#000" font-weight="bold">1</text>
+<text x="209.0" y="355.48" text-anchor="middle" font-size="18.7" fill="#000" font-weight="bold">2</text>
+<text x="209.0" y="411.36" text-anchor="middle" font-size="18.7" fill="#000" font-weight="bold">3</text>
+<text x="418.0" y="411.36" text-anchor="middle" font-size="18.7" fill="#000" font-weight="bold">4</text>
+<text x="418.0" y="355.48" text-anchor="middle" font-size="18.7" fill="#000" font-weight="bold">5</text>
+<text x="418.0" y="299.6" text-anchor="middle" font-size="18.7" fill="#000" font-weight="bold">6</text>
+<text x="385.0" y="615.0" text-anchor="middle" font-size="15" fill="#555">ร่องขาว = ตัดทะลุ 1 มม. แยกฝั่งไฟต่ำ (ซ้าย) กับ 220V (ขวา)</text>
+<text x="760" y="92" font-size="20" font-weight="bold">ข. ลายสำหรับพิมพ์รีด (กลับด้านแล้ว)</text>
+<rect x="800" y="150" width="350.0" height="259.0" fill="#fff" stroke="#333" stroke-width="2"/>
+<polyline points="1087.0,241.0 1129.0,241.0 1129.0,262.0" fill="none" stroke="#000" stroke-width="8.4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1129.0,302.6 1129.0,378.20000000000005" fill="none" stroke="#000" stroke-width="8.4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1087.0,276.56 1087.0,312.12 1085.6,378.20000000000005" fill="none" stroke="#000" stroke-width="8.4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="877.0,178.0 825.2,178.0" fill="none" stroke="#000" stroke-width="16.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="877.0,178.0 877.0,259.2" fill="none" stroke="#000" stroke-width="16.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="889.6,214.39999999999998 877.0,214.39999999999998" fill="none" stroke="#000" stroke-width="11.200000000000001" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="954.0,241.0 954.0,214.39999999999998 931.6,214.39999999999998" fill="none" stroke="#000" stroke-width="8.4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="954.0,312.12 819.6,312.12 819.6,348.79999999999995 844.8,348.79999999999995" fill="none" stroke="#000" stroke-width="8.4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="844.8,348.79999999999995 844.8,385.20000000000005" fill="none" stroke="#000" stroke-width="8.4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="885.4,385.20000000000005 909.2,385.20000000000005 909.2,348.79999999999995" fill="none" stroke="#000" stroke-width="14.0" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="909.2,385.20000000000005 945.6,385.20000000000005" fill="none" stroke="#000" stroke-width="14.0" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="1073.0" y="231.2" width="28.0" height="19.599999999999998" rx="2.8000000000000003" fill="#000"/>
+<rect x="1073.0" y="266.76" width="28.0" height="19.599999999999998" rx="2.8000000000000003" fill="#000"/>
+<rect x="1073.0" y="302.32" width="28.0" height="19.599999999999998" rx="2.8000000000000003" fill="#000"/>
+<rect x="940.0" y="231.2" width="28.0" height="19.599999999999998" rx="2.8000000000000003" fill="#000"/>
+<rect x="940.0" y="266.76" width="28.0" height="19.599999999999998" rx="2.8000000000000003" fill="#000"/>
+<rect x="940.0" y="302.32" width="28.0" height="19.599999999999998" rx="2.8000000000000003" fill="#000"/>
+<rect x="1119.2" y="251.5" width="19.599999999999998" height="21.0" rx="2.8000000000000003" fill="#000"/>
+<rect x="1119.2" y="292.1" width="19.599999999999998" height="21.0" rx="2.8000000000000003" fill="#000"/>
+<rect x="1113.6" y="362.80000000000007" width="30.800000000000004" height="30.800000000000004" rx="2.8000000000000003" fill="#000"/>
+<rect x="1070.1999999999998" y="362.80000000000007" width="30.800000000000004" height="30.800000000000004" rx="2.8000000000000003" fill="#000"/>
+<rect x="942.8" y="159.8" width="50.4" height="36.4" rx="2.8000000000000003" fill="#000"/>
+<rect x="863.0" y="159.8" width="28.0" height="36.4" rx="2.8000000000000003" fill="#000"/>
+<rect x="809.8000000000001" y="162.6" width="30.800000000000004" height="30.800000000000004" rx="2.8000000000000003" fill="#000"/>
+<rect x="921.8000000000001" y="202.49999999999997" width="19.599999999999998" height="23.8" rx="2.8000000000000003" fill="#000"/>
+<rect x="879.8000000000001" y="202.49999999999997" width="19.599999999999998" height="23.8" rx="2.8000000000000003" fill="#000"/>
+<rect x="851.8" y="242.39999999999998" width="50.4" height="33.6" rx="2.8000000000000003" fill="#000"/>
+<rect x="899.4000000000001" y="333.4" width="19.599999999999998" height="30.800000000000004" rx="2.8000000000000003" fill="#000"/>
+<rect x="835.0" y="333.4" width="19.599999999999998" height="30.800000000000004" rx="2.8000000000000003" fill="#000"/>
+<rect x="875.6" y="373.30000000000007" width="19.599999999999998" height="23.8" rx="2.8000000000000003" fill="#000"/>
+<rect x="835.0" y="373.30000000000007" width="19.599999999999998" height="23.8" rx="2.8000000000000003" fill="#000"/>
+<rect x="930.2" y="369.80000000000007" width="30.800000000000004" height="30.800000000000004" rx="2.8000000000000003" fill="#000"/>
+<rect x="1013.5" y="220.0" width="14.0" height="112.0" fill="#fff" stroke="#999" stroke-width="1"/>
+<text x="975.0" y="437.0" text-anchor="middle" font-size="15" fill="#555">ใช้ไฟล์ pcb-smd-print-mirror.svg พิมพ์ขนาดจริง 100%</text>
+<text x="800" y="540" font-size="20" font-weight="bold">ค. ชิ้นส่วน SMD บนบอร์ดนี้</text>
+<text x="810" y="570" font-size="16"><tspan font-weight="bold">U1</tspan>  MOC3063S-TA1 (SMD-6)</text><text x="830" y="590" font-size="13" fill="#666">opto-triac zero-cross 600V</text>
+<text x="810" y="612" font-size="16"><tspan font-weight="bold">Q1</tspan>  Z0109MN / BT134W-600 (SOT-223)</text><text x="830" y="632" font-size="13" fill="#666">TRIAC 1A — ขา 1=MT1, 2=MT2, 3=G, แท็บ=MT2</text>
+<text x="810" y="654" font-size="16"><tspan font-weight="bold">F1</tspan>  ฟิวส์ SMD 2410 T2A</text><text x="830" y="674" font-size="13" fill="#666">หรือฟิวส์หลอดแก้วขาพับวางบนแพด</text>
+<text x="810" y="696" font-size="16"><tspan font-weight="bold">R1</tspan>  220Ω 1206</text><text x="830" y="716" font-size="13" fill="#666">GPIO5 → MOC</text>
+<text x="810" y="738" font-size="16"><tspan font-weight="bold">R2</tspan>  360Ω 1206</text><text x="830" y="758" font-size="13" fill="#666">MOC → L</text>
+<text x="810" y="780" font-size="16"><tspan font-weight="bold">R3</tspan>  330Ω 1206</text><text x="830" y="800" font-size="13" fill="#666">G ↔ MT1</text>
+<g font-size="16">
+<text x="60" y="640" font-size="20" font-weight="bold">ง. ขั้นตอนกัดลาย + ประกอบ</text>
+<text x="80" y="672">1. พิมพ์ pcb-smd-print-mirror.svg ด้วย<tspan font-weight="bold">เครื่องเลเซอร์</tspan> บนกระดาษมัน (สเกล 100%)</text>
+<text x="80" y="700">2. ขัดแผ่นทองแดงด้วยฝอยขัด/แอลกอฮอล์ → รีดด้วยเตารีดร้อนสุด 3–5 นาที</text>
+<text x="80" y="728">3. แช่น้ำ ลอกกระดาษ → เติมจุดขาดด้วยปากกาเคมี → กัดด้วยเฟอร์ริกคลอไรด์</text>
+<text x="80" y="756">4. ล้างหมึกด้วยทินเนอร์ → <tspan font-weight="bold">ตัดร่อง 1 มม.</tspan> ด้วยใบเลื่อยเล็ก/ดอกเจาะเรียงรู</text>
+<text x="80" y="784">5. ทาฟลักซ์ → บัดกรี SMD (ตัวใหญ่ก่อน: TRIAC, MOC, ฟิวส์ แล้วค่อย R)</text>
+<text x="80" y="812">6. ตรวจด้วยมิเตอร์: L เข้า ↔ GPIO5/GND ต้อง <tspan font-weight="bold">ไม่ต่อถึงกัน</tspan> (ค่าเป็น ∞)</text>
+<text x="80" y="840">7. เคลือบน้ำยาเคลือบปริ้น/สีทาเล็บใส ยกเว้นแพดสาย → ต่อสาย 0.75 มม.²</text>
+<text x="80" y="868">8. ขาที่ 2 (กลาง) ของ TRIAC ไม่มีแพด — <tspan font-weight="bold">ตัดทิ้ง</tspan> (MT2 ใช้แท็บแทน)</text>
+<text x="80" y="910" fill="#b71c1c" font-weight="bold">⚠ ระยะฝั่งไฟต่ำ ↔ 220V ≥ 6 มม. ทุกจุด — ห้ามเติมตะกั่ว/ทองแดงข้ามร่อง</text>
+<text x="80" y="938" fill="#b71c1c">ลายนี้ออกแบบบนกระดาษ ยังไม่ได้ทดสอบจริง — เทียบขนาดแพดกับชิ้นส่วนจริงก่อนกัด</text>
+</g></svg>

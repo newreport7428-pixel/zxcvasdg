@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="850" viewBox="0 0 1440 850" font-family="Loma, sans-serif"><rect width="100%" height="100%" fill="#fff"/>
+<style>.w{fill:none;stroke-width:5;stroke-linecap:round;stroke-linejoin:round}.L{stroke:#d32f2f}.N{stroke:#1565c0}.S{stroke:#2e7d32}.t{font-size:16px}.tb{font-size:20px;font-weight:bold}</style>
+<text x="720" y="40" text-anchor="middle" font-size="28" font-weight="bold">สวิตช์เดิมตัด L หรือ N ก็ได้ — โมดูลต่อแบบเดียวกัน</text>
+<rect x="25" y="60" width="450" height="665" rx="14" fill="#fafafa" stroke="#bbb" stroke-width="2"/>
+<text x="250" y="95" text-anchor="middle" class="tb">ตอนนี้ แบบที่ 1: สวิตช์ตัด L</text>
+<rect x="200" y="500" width="110" height="140" rx="10" fill="#fff" stroke="#555" stroke-width="2"/>
+<rect x="45" y="130" width="70" height="90" rx="6" fill="#eee" stroke="#555"/><text x="80" y="180" text-anchor="middle" class="t">ตู้ไฟ</text>
+<text x="250" y="125" text-anchor="middle" font-size="14" fill="#777">── ฝ้าเพดาน ──</text>
+<path class="w L" d="M115 155 H230"/><path class="w N" d="M115 195 H230"/>
+<text x="125" y="148" font-size="14" fill="#d32f2f">L</text><text x="125" y="215" font-size="14" fill="#1565c0">N</text>
+<rect x="230" y="135" width="70" height="110" rx="8" fill="#fff" stroke="#555" stroke-dasharray="5 4"/><text x="265" y="268" text-anchor="middle" font-size="13" fill="#555">กล่องพักสาย</text>
+<path class="w N" d="M230 195 H365 V290 H405 V278"/>
+<path class="w L" d="M230 155 H250 V520 H235 V545"/>
+<path class="w L" d="M275 575 V620 H280 V120 H405 V222"/>
+<text x="290" y="420" font-size="14" fill="#d32f2f">สาย L ลงสวิตช์ 2 เส้น</text>
+<circle cx="405" cy="250" r="28" fill="#fff59d" stroke="#333" stroke-width="3"/><path d="M387 232 L423 268 M423 232 L387 268" stroke="#333" stroke-width="3"/>
+<text x="405" y="325" text-anchor="middle" font-size="14">หลอดไฟ</text>
+<circle cx="235" cy="545" r="5" fill="#222"/><circle cx="275" cy="575" r="5" fill="#222"/><line x1="235" y1="545" x2="270" y2="530" stroke="#222" stroke-width="4"/>
+<text x="255" y="660" text-anchor="middle" font-size="14">สวิตช์เดิมบนผนัง</text>
+<rect x="495" y="60" width="450" height="665" rx="14" fill="#fafafa" stroke="#bbb" stroke-width="2"/>
+<text x="720" y="95" text-anchor="middle" class="tb">ตอนนี้ แบบที่ 2: สวิตช์ตัด N</text>
+<rect x="670" y="500" width="110" height="140" rx="10" fill="#fff" stroke="#555" stroke-width="2"/>
+<rect x="515" y="130" width="70" height="90" rx="6" fill="#eee" stroke="#555"/><text x="550" y="180" text-anchor="middle" class="t">ตู้ไฟ</text>
+<text x="720" y="125" text-anchor="middle" font-size="14" fill="#777">── ฝ้าเพดาน ──</text>
+<path class="w L" d="M585 155 H700"/><path class="w N" d="M585 195 H700"/>
+<text x="595" y="148" font-size="14" fill="#d32f2f">L</text><text x="595" y="215" font-size="14" fill="#1565c0">N</text>
+<rect x="700" y="135" width="70" height="110" rx="8" fill="#fff" stroke="#555" stroke-dasharray="5 4"/><text x="735" y="268" text-anchor="middle" font-size="13" fill="#555">กล่องพักสาย</text>
+<path class="w L" d="M700 155 H875 V222"/>
+<path class="w N" d="M700 195 H720 V520 H705 V545"/>
+<path class="w N" d="M745 575 V620 H750 V320 H875 V278"/>
+<text x="760" y="420" font-size="14" fill="#1565c0">สาย N ลงสวิตช์ 2 เส้น</text>
+<text x="720" y="700" text-anchor="middle" font-size="14" fill="#b71c1c">⚠ ปิดสวิตช์แล้วหลอดยังมีไฟ L ค้าง (อันตรายตอนเปลี่ยนหลอด)</text>
+<circle cx="875" cy="250" r="28" fill="#fff59d" stroke="#333" stroke-width="3"/><path d="M857 232 L893 268 M893 232 L857 268" stroke="#333" stroke-width="3"/>
+<text x="875" y="325" text-anchor="middle" font-size="14">หลอดไฟ</text>
+<circle cx="705" cy="545" r="5" fill="#222"/><circle cx="745" cy="575" r="5" fill="#222"/><line x1="705" y1="545" x2="740" y2="530" stroke="#222" stroke-width="4"/>
+<text x="725" y="660" text-anchor="middle" font-size="14">สวิตช์เดิมบนผนัง</text>
+<rect x="965" y="60" width="450" height="665" rx="14" fill="#e8f5e9" stroke="#bbb" stroke-width="2"/>
+<text x="1190" y="95" text-anchor="middle" class="tb">หลังติดโมดูล (ใช้ได้ทั้ง 2 แบบ)</text>
+<rect x="1140" y="500" width="110" height="140" rx="10" fill="#fff" stroke="#555" stroke-width="2"/>
+<rect x="985" y="130" width="70" height="90" rx="6" fill="#eee" stroke="#555"/><text x="1020" y="180" text-anchor="middle" class="t">ตู้ไฟ</text>
+<text x="1190" y="125" text-anchor="middle" font-size="14" fill="#777">── ฝ้าเพดาน ──</text>
+<path class="w L" d="M1055 155 H1170"/><path class="w N" d="M1055 195 H1170"/>
+<text x="1065" y="148" font-size="14" fill="#d32f2f">L</text><text x="1065" y="215" font-size="14" fill="#1565c0">N</text>
+<rect x="1170" y="135" width="120" height="110" rx="8" fill="#212121"/><text x="1230" y="178" text-anchor="middle" font-size="15" fill="#fff">โมดูล</text><text x="1230" y="200" text-anchor="middle" font-size="13" fill="#bbb">ESP32</text>
+<path class="w L" d="M1290 160 H1345 V222"/><path class="w N" d="M1290 225 H1305 V290 H1345 V278"/>
+<text x="1295" y="152" font-size="13" fill="#d32f2f">LAMP-L</text><text x="1295" y="217" font-size="13" fill="#1565c0">LAMP-N</text>
+<path class="w S" d="M1195 245 V520 H1175 V545"/><path class="w S" d="M1255 245 V620 H1215 V575" />
+<text x="1187" y="300" text-anchor="end" font-size="13" fill="#2e7d32">SW-1</text><text x="1263" y="300" font-size="13" fill="#2e7d32">SW-2</text>
+<text x="1270" y="400" font-size="14" fill="#2e7d32">สาย 2 เส้นเดิม</text><text x="1270" y="420" font-size="14" fill="#2e7d32">(ปลดจากไฟบ้านแล้ว)</text>
+<circle cx="1345" cy="250" r="28" fill="#fff59d" stroke="#333" stroke-width="3"/><path d="M1327 232 L1363 268 M1363 232 L1327 268" stroke="#333" stroke-width="3"/>
+<text x="1345" y="320" text-anchor="middle" font-size="14">หลอดไฟ</text>
+<circle cx="1175" cy="545" r="5" fill="#222"/><circle cx="1215" cy="575" r="5" fill="#222"/><line x1="1175" y1="545" x2="1210" y2="530" stroke="#222" stroke-width="4"/>
+<text x="1195" y="660" text-anchor="middle" font-size="14">สวิตช์เดิมบนผนัง</text>
+<text x="1190" y="690" text-anchor="middle" font-size="14" fill="#1b5e20">สวิตช์กลายเป็นแค่ "หน้าสัมผัส" ไฟ 3.3V</text><text x="1190" y="710" text-anchor="middle" font-size="14" fill="#1b5e20">ไม่สนว่าเดิมตัด L หรือ N</text>
+<g font-size="16"><text x="40" y="765" font-weight="bold">หลักการ: ติดโมดูลตรงจุดที่มีทั้ง L และ N ตรงจากตู้ไฟ (กล่องพักสายบนฝ้า / ขั้วหลอด) → ปลดสาย 2 เส้นที่ลงสวิตช์ออกจากไฟบ้านทั้งหมด → ใช้เป็น SW-1/SW-2</text>
+<text x="40" y="793">หาสาย L ด้วยไขควงวัดไฟ (ไฟติด = L) ให้ต่อเข้าขา L ของโมดูล เพื่อให้ TRIAC ตัดสาย L เสมอ — ถ้ากล่องสวิตช์มี N อยู่แล้ว ติดโมดูลในกล่องสวิตช์ได้เลย</text>
+<text x="40" y="821" fill="#b71c1c">⚠ ปิดเบรกเกอร์ก่อนทำ และวัดสาย SW-1/SW-2 ด้วยมิเตอร์ว่าไม่มีไฟ 220V ค้างก่อนต่อเข้าโมดูล</text></g></svg>
