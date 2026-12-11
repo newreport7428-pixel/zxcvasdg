@@ -1,0 +1,17 @@
+Ref,Qty,Part,Value/Model,Package,Note
+U1,1,MCU board,ESP32-C3 SuperMini,22.5x18mm,USB-C onboard LED GPIO8 BOOT GPIO9
+PS1,1,AC-DC isolated 5V,HLK-PM01 (alt: HLK-5M05 / IRM-01-5),34x20x15mm,600mA
+K1,1,Relay 5V 5A 250VAC,Hongfa HF32FA-G/005-HSL1,18.4x7.2x15.3mm,lighting load <=2A
+F1,1,Fuse slow-blow,T1A 250V,SMD 2410 or radial,
+RV1,1,Varistor,07D471K,Radial 7mm,across L-N after fuse
+Q1,1,NPN transistor,MMBT2222A / S8050,SOT-23,relay driver
+D1,1,Diode,1N4148W,SOD-123,flyback across relay coil
+R1,1,Resistor,1k,0805,base resistor
+R2,1,Resistor,10k,0805,base pull-down
+R3,1,Resistor,1k,0805,switch input series
+R4,1,Resistor,10k,0805,switch input pull-up to 3V3
+C1,1,Capacitor,100uF 6.3V,1206 / radial,PSU output
+C2,1,Capacitor,100nF,0805,switch input filter
+J1,1,Screw terminal 3P,KF128 / DG128 5.0mm,,L N OUT
+J2,1,Screw terminal 2P,KF350 3.5mm,,S1 S2 (low voltage)
+-,1,Enclosure,Clear heat-shrink 40mm or PETG/ABS 3D printed,,

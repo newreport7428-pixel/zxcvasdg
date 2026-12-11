@@ -1,0 +1,107 @@
+# ESP32-C3 Smart Switch Mini — ESPHome
+# GPIO4 = อินพุตจากสวิตช์เดิม (S1, active low, S2 = GND)
+# GPIO5 = ขับรีเลย์ (ผ่าน NPN)
+# GPIO8 = LED สถานะบนบอร์ด (active low)
+#
+# ใส่ค่า wifi_ssid / wifi_password / ota_password ใน secrets.yaml
+
+substitutions:
+  name: esp32-switch
+  friendly_name: "ไฟห้อง"
+  # "toggle" = สวิตช์กระดกธรรมดา (สลับทุกครั้งที่โยก)
+  # "button" = สวิตช์กดเด้ง (สลับเมื่อกด)
+  switch_mode: toggle
+
+esphome:
+  name: ${name}
+  friendly_name: ${friendly_name}
+
+esp32:
+  board: esp32-c3-devkitm-1
+  framework:
+    type: esp-idf
+
+logger:
+
+api:
+
+ota:
+  - platform: esphome
+    password: !secret ota_password
+
+wifi:
+  ssid: !secret wifi_ssid
+  password: !secret wifi_password
+  power_save_mode: none
+  # ถ้าต่อ Wi-Fi ไม่ได้ จะเปิด AP ให้ตั้งค่าใหม่ได้
+  ap:
+    ssid: "${name}-setup"
+
+captive_portal:
+
+web_server:
+  port: 80
+
+status_led:
+  pin:
+    number: GPIO8
+    inverted: true
+
+output:
+  - platform: gpio
+    id: relay_out
+    pin: GPIO5
+
+light:
+  - platform: binary
+    id: main_light
+    name: "Light"
+    output: relay_out
+    # จำสถานะหลังไฟดับ (ค่าเริ่มต้น = ปิด)
+    restore_mode: RESTORE_DEFAULT_OFF
+
+binary_sensor:
+  - platform: gpio
+    id: wall_switch
+    name: "Wall Switch"
+    internal: true
+    pin:
+      number: GPIO4
+      mode:
+        input: true
+        pullup: true
+      inverted: true
+    filters:
+      - delayed_on_off: 50ms
+    # โหมด toggle: ทุกครั้งที่สวิตช์เปลี่ยนสถานะ (ขึ้น/ลง) -> สลับไฟ
+    on_state:
+      then:
+        - if:
+            condition:
+              # millis() > 3000 กันไม่ให้สลับเองตอนบูต (ค่าเริ่มต้นของสวิตช์)
+              lambda: 'return std::string("${switch_mode}") == "toggle" && millis() > 3000;'
+            then:
+              - light.toggle: main_light
+    # โหมด button: สลับเมื่อกด
+    on_press:
+      then:
+        - if:
+            condition:
+              lambda: 'return std::string("${switch_mode}") == "button" && millis() > 3000;'
+            then:
+              - light.toggle: main_light
+
+  - platform: status
+    name: "Status"
+
+sensor:
+  - platform: wifi_signal
+    name: "WiFi Signal"
+    update_interval: 60s
+  - platform: internal_temperature
+    name: "Chip Temperature"
+    update_interval: 60s
+
+button:
+  - platform: restart
+    name: "Restart"
