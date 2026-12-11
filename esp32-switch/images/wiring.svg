@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="960" viewBox="0 0 1440 960" font-family="Loma, sans-serif">
+<style>
+ .w{fill:none;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+ .halo{fill:none;stroke:#fff;stroke-width:12}
+ .L{stroke:#d32f2f}.N{stroke:#1565c0}.H{stroke:#ef6c00}.V{stroke:#c62828;stroke-dasharray:0}.G{stroke:#222}.S{stroke:#2e7d32}.P{stroke:#8e24aa}
+ .box{stroke:#333;stroke-width:2.5}
+ .t{font-size:20px;fill:#222}.tb{font-size:22px;font-weight:bold;fill:#111}.ts{font-size:16px;fill:#444}
+ .pin{font-size:15px;fill:#333}
+ .res{fill:#fff;stroke:#333;stroke-width:2.5}
+ .dot{fill:#222}
+</style>
+<rect width="1440" height="960" fill="#fff"/>
+<text x="720" y="42" text-anchor="middle" class="tb" font-size="30">ESP32 สวิตช์ไฟ 6 ขา — WX-DC12003 (5V) + ESP32-C3 SuperMini</text>
+
+<!-- zones -->
+<rect x="170" y="70" width="1100" height="395" fill="#ffebee"/>
+<rect x="170" y="465" width="1100" height="440" fill="#e8f5e9"/>
+<line x1="170" y1="465" x2="1270" y2="465" stroke="#b71c1c" stroke-width="3" stroke-dasharray="14 8"/>
+<text x="190" y="98" class="tb" fill="#b71c1c" style="fill:#b71c1c">⚡ ฝั่ง 220V — อันตราย</text>
+<text x="190" y="893" class="tb" style="fill:#1b5e20">✓ ฝั่งไฟต่ำ 3.3–5V — ปลอดภัย (แยกด้วยหม้อแปลง + MOC3063)</text>
+<rect x="170" y="70" width="1100" height="835" fill="none" stroke="#555" stroke-width="2" stroke-dasharray="6 6"/>
+
+<!-- ===== N bus ===== -->
+<path class="w N" d="M170 200 H1270"/><rect x="371" y="193" width="18" height="14" fill="#ffebee"/><rect x="791" y="193" width="18" height="14" fill="#ffebee"/><rect x="1056" y="193" width="18" height="14" fill="#ffebee"/><rect x="1181" y="193" width="18" height="14" fill="#ffebee"/>
+<!-- ===== L bus ===== -->
+<path class="w L" d="M170 120 H215 M285 120 H1010"/>
+<!-- fuse -->
+<rect x="215" y="106" width="70" height="28" rx="6" class="res"/>
+<text x="250" y="126" text-anchor="middle" class="pin">T2A</text>
+<text x="250" y="160" text-anchor="middle" class="ts">ฟิวส์</text>
+
+<!-- WX L / N pins -->
+<path class="w L" d="M380 120 V290"/>
+<circle cx="380" cy="120" r="7" class="dot"/>
+<path class="w N" d="M500 200 V290"/><circle cx="500" cy="200" r="7" class="dot"/>
+
+<!-- WX module -->
+<rect x="320" y="290" width="240" height="270" rx="8" fill="#1976d2" class="box"/>
+<rect x="320" y="440" width="240" height="50" fill="#fdd835" opacity=".9"/>
+<text x="440" y="345" text-anchor="middle" class="tb" style="fill:#fff">WX-DC12003</text>
+<text x="440" y="375" text-anchor="middle" class="ts" style="fill:#e3f2fd">AC 220V → DC 5V</text>
+<text x="440" y="472" text-anchor="middle" class="pin">หม้อแปลงแยกไฟ</text>
+<text x="380" y="312" text-anchor="middle" class="pin" style="fill:#fff">L</text>
+<text x="500" y="312" text-anchor="middle" class="pin" style="fill:#fff">N</text>
+<text x="380" y="550" text-anchor="middle" class="pin" style="fill:#fff">VCC+</text>
+<text x="500" y="550" text-anchor="middle" class="pin" style="fill:#fff">GND−</text>
+
+<!-- R2 360 from L bus to MOC pin6 -->
+<path class="w H" d="M800 120 V330"/>
+<circle cx="800" cy="120" r="7" class="dot"/>
+<rect x="786" y="225" width="28" height="70" class="res"/>
+<text x="740" y="265" text-anchor="end" class="pin">R2 360Ω</text>
+
+<!-- Triac -->
+<rect x="1010" y="90" width="110" height="62" rx="6" fill="#455a64" class="box"/>
+<text x="1065" y="118" text-anchor="middle" class="pin" style="fill:#fff;font-weight:bold">TRIAC</text>
+<text x="1065" y="138" text-anchor="middle" class="pin" style="fill:#fff">BT131-600</text>
+<text x="1000" y="86" text-anchor="end" class="ts">MT2</text>
+<text x="1130" y="86" class="ts">MT1</text>
+<path class="w L" d="M1120 120 H1270"/>
+<!-- gate & R3 -->
+<path class="w H" d="M1065 152 V285 H860 V330"/>
+<text x="1075" y="175" class="ts">G</text>
+<circle cx="1065" cy="285" r="7" class="dot"/>
+<path class="w H" d="M1065 285 H1190 V120"/>
+<circle cx="1190" cy="120" r="7" class="dot"/>
+<rect x="1176" y="215" width="28" height="60" class="res"/>
+<text x="1168" y="250" text-anchor="end" class="pin">R3 330Ω</text>
+
+<!-- MOC3063 -->
+<rect x="760" y="330" width="140" height="230" rx="8" fill="#fafafa" class="box"/>
+<text x="830" y="410" text-anchor="middle" class="tb">MOC3063</text>
+<text x="830" y="436" text-anchor="middle" class="ts">opto-triac</text>
+<text x="830" y="456" text-anchor="middle" class="ts">zero-cross</text>
+<text x="800" y="352" text-anchor="middle" class="pin">6</text>
+<text x="860" y="352" text-anchor="middle" class="pin">4</text>
+<text x="800" y="550" text-anchor="middle" class="pin">1</text>
+<text x="860" y="550" text-anchor="middle" class="pin">2</text>
+
+<!-- ===== LOW VOLTAGE ===== -->
+<!-- SuperMini -->
+<rect x="580" y="640" width="340" height="180" rx="10" fill="#212121" class="box"/>
+<rect x="890" y="690" width="40" height="60" rx="6" fill="#9e9e9e"/>
+<text x="750" y="725" text-anchor="middle" class="tb" style="fill:#fff">ESP32-C3</text>
+<text x="750" y="752" text-anchor="middle" class="tb" style="fill:#fff">SuperMini</text>
+<text x="905" y="775" text-anchor="middle" class="pin" style="fill:#bbb">USB-C</text>
+<text x="598" y="695" class="pin" style="fill:#fff">5V</text>
+<text x="598" y="765" class="pin" style="fill:#fff">4</text>
+<text x="800" y="662" text-anchor="middle" class="pin" style="fill:#fff">5</text>
+<text x="650" y="812" text-anchor="middle" class="pin" style="fill:#fff">G</text>
+
+<!-- 5V -->
+<path class="w V" d="M380 560 V690 H580"/>
+<text x="470" y="682" text-anchor="middle" class="pin" style="fill:#c62828">+5V</text>
+<!-- GND bus -->
+<path class="w G" d="M170 860 H960 M650 820 V860"/>
+<circle cx="500" cy="860" r="7" class="dot"/><circle cx="650" cy="860" r="7" class="dot"/>
+<text x="1000" y="866" class="pin">GND</text>
+<!-- GPIO5 -> R1 -> MOC pin1 -->
+<path class="w P" d="M800 560 V640"/>
+<rect x="786" y="570" width="28" height="55" class="res"/>
+<text x="740" y="603" text-anchor="end" class="pin">R1 220Ω</text>
+<!-- MOC pin2 -> GND -->
+<path class="w G" d="M860 560 V600 H960 V860"/>
+<circle cx="960" cy="860" r="0"/>
+<!-- SW-1 -> R4 -> GPIO4 ; C1 -->
+
+<path class="w S" d="M170 760 H260 M330 760 H580"/>
+<rect x="260" y="746" width="70" height="28" class="res"/>
+<text x="295" y="735" text-anchor="middle" class="pin">R4 1k</text>
+<circle cx="430" cy="760" r="7" class="dot"/><rect x="491" y="753" width="18" height="14" fill="#e8f5e9"/><path class="w G" d="M500 560 V860"/>
+<path class="w S" d="M430 760 V800"/>
+<path class="w G" d="M430 815 V860"/>
+<line x1="410" y1="800" x2="450" y2="800" stroke="#333" stroke-width="4"/>
+<line x1="410" y1="815" x2="450" y2="815" stroke="#333" stroke-width="4"/>
+<text x="400" y="812" text-anchor="end" class="pin">C1 100nF</text>
+<circle cx="430" cy="860" r="7" class="dot"/>
+
+<!-- ===== terminals ===== -->
+<g font-size="20" font-weight="bold">
+<circle cx="170" cy="120" r="11" fill="#fff" stroke="#d32f2f" stroke-width="4"/>
+<circle cx="170" cy="200" r="11" fill="#fff" stroke="#1565c0" stroke-width="4"/>
+<circle cx="170" cy="760" r="11" fill="#fff" stroke="#2e7d32" stroke-width="4"/>
+<circle cx="170" cy="860" r="11" fill="#fff" stroke="#222" stroke-width="4"/>
+<circle cx="1270" cy="120" r="11" fill="#fff" stroke="#d32f2f" stroke-width="4"/>
+<circle cx="1270" cy="200" r="11" fill="#fff" stroke="#1565c0" stroke-width="4"/>
+<text x="150" y="112" text-anchor="end" fill="#d32f2f">L</text>
+<text x="150" y="192" text-anchor="end" fill="#1565c0">N</text>
+<text x="150" y="750" text-anchor="end" fill="#2e7d32">SW-1</text>
+<text x="150" y="885" text-anchor="end" fill="#222">SW-2</text>
+<text x="1290" y="112" fill="#d32f2f">LAMP-L</text>
+<text x="1290" y="232" fill="#1565c0">LAMP-N</text>
+</g>
+<!-- mains source -->
+<path class="w L" d="M40 120 H159"/><path class="w N" d="M40 200 H159"/>
+<text x="40" y="160" class="t">ไฟบ้าน</text>
+<text x="40" y="232" class="ts">220V</text>
+<!-- wall switch -->
+<path class="w S" d="M159 760 H90 V785"/>
+<path class="w G" d="M159 860 H90 V835"/>
+<line x1="90" y1="835" x2="62" y2="790" stroke="#333" stroke-width="4"/>
+<circle cx="90" cy="785" r="5" class="dot"/><circle cx="90" cy="835" r="5" class="dot"/>
+<text x="28" y="740" class="t">สวิตช์</text>
+<text x="28" y="764" class="t">เดิม</text>
+<!-- lamp -->
+<path class="w L" d="M1281 120 H1380 V135"/><path class="w N" d="M1281 200 H1380 V185"/>
+<circle cx="1380" cy="160" r="25" fill="#fff59d" stroke="#333" stroke-width="3"/>
+<path d="M1362 142 L1398 178 M1398 142 L1362 178" stroke="#333" stroke-width="3"/>
+<text x="1380" y="275" text-anchor="middle" class="t">หลอดไฟ</text>
+
+<!-- notes -->
+<g class="ts">
+<text x="1000" y="520" class="t" font-weight="bold">หมายเหตุ</text>
+<text x="1000" y="548">• GPIO5 = HIGH → ไฟติด</text>
+<text x="1000" y="572">• GPIO4 = สวิตช์เดิม (pull-up ภายใน)</text>
+<text x="1000" y="596">• โยกสวิตช์ทางไหนก็สลับไฟ</text>
+<text x="1000" y="620">• หลอดรวม 5–150W</text>
+<text x="1000" y="644">• เสียบ USB-C ต้องถอดไฟบ้านก่อน</text>
+<text x="1000" y="668">• ฝั่ง 220V ห่างฝั่งไฟต่ำ ≥ 6 มม.</text>
+</g>
+</svg>
