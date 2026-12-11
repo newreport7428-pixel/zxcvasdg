@@ -24,9 +24,11 @@ select,button{font:inherit;font-size:13px;padding:5px 8px}button{cursor:pointer;
 <label>ลึก (ถึงผนัง) <input id="odp" type="range" min="25" max="60" step="0.5" value="40"><output data-out="odp"></output></label>
 <label>ความหนาผนัง <input id="wt" type="range" min="1" max="5" step="0.5" value="2.5"><output data-out="wt"></output></label>
 <label>ระยะรูน็อต <input id="bs" type="range" min="60" max="110" step="0.5" value="83.5"><output data-out="bs"></output></label>
-<label>แผ่นยึด หนา <input id="bt" type="range" min="2" max="30" step="0.5" value="18"><output data-out="bt"></output></label>
+<label>แผ่นยึด ยื่นเข้ามา <input id="bt" type="range" min="2" max="40" step="0.5" value="23.5"><output data-out="bt"></output></label>
 <label>แผ่นยึด สูง <input id="bh" type="range" min="10" max="70" step="0.5" value="65"><output data-out="bh"></output></label>
-<label>แผ่นยึด ลึก <input id="bd" type="range" min="2" max="60" step="0.5" value="40"><output data-out="bd"></output></label>
+<label>แผ่นยึด หนา(ลึก) <input id="bd" type="range" min="1" max="60" step="0.5" value="3"><output data-out="bd"></output></label>
+<label><span>มีเสาน็อตใต้แผ่น</span><input id="bpost" type="checkbox" checked></label>
+<label>เสาน็อต Ø <input id="bdia" type="range" min="4" max="14" step="0.5" value="7"><output data-out="bdia"></output></label>
 <label><span>แสดงหน้ากาก</span><input id="plate" type="checkbox" checked></label>
 <h2>ช่องบนหน้ากาก (ซ้าย → ขวา)</h2>
 <label>ช่อง 1 <select id="s1"><option value="out" selected>ปลั๊ก (ลูกปลั๊ก)</option><option value="sw">สวิตช์</option><option value="none">ว่าง</option><option value="dbl">ปลั๊กคู่ (เต็ม 3 ช่อง)</option></select></label>
@@ -47,7 +49,7 @@ select,button{font:inherit;font-size:13px;padding:5px 8px}button{cursor:pointer;
 <label>ยกจากก้นกล่อง <input id="mz" type="range" min="0" step="0.5" value="0"><output data-out="mz"></output></label>
 <button id="fit">หาที่วางอัตโนมัติ</button>
 <div id="status"></div>
-<p class="note">ลากเพื่อหมุน • ล้อเมาส์/จีบนิ้วเพื่อซูม<br>ลูกปลั๊ก/สวิตช์จำลองเป็นกล่อง 22.5×45 มม. ต่อช่อง — ความลึกจริงขึ้นกับรุ่น วัดแล้วปรับ<br>แผ่นยึดน็อตหน้ากาก 2 ข้าง ยื่นจากผนังซ้าย-ขวาเข้ามา — "หนา" = วัดจากผนังด้านในถึงขอบแผ่น, "สูง/ลึก" ถ้าเกินกล่องจะถูกตัดให้เต็มกล่อง<br>สายไฟ 6 เส้นออกด้านซ้ายของโมดูล เผื่อที่ให้สายด้วย</p>
+<p class="note">ลากเพื่อหมุน • ล้อเมาส์/จีบนิ้วเพื่อซูม<br>ลูกปลั๊ก/สวิตช์จำลองเป็นกล่อง 22.5×45 มม. ต่อช่อง — ความลึกจริงขึ้นกับรุ่น วัดแล้วปรับ<br>แผ่นยึดน็อตหัว-ท้ายกล่อง (ตามรูปกล่องจริง): เป็นแผ่นหน้าบางเต็มความกว้าง มีรูน็อตกลาง — ใต้แผ่นเป็นช่องโล่ง ซุกโมดูลได้ (หลบเสาน็อต)<br>สายไฟ 6 เส้นออกด้านที่หันเข้ากลางกล่อง เผื่อที่ให้สายด้วย</p>
 </div>
 <div id="view"><div class="views"><button data-view="iso">มุมเฉียง</button><button data-view="front">ด้านหน้า</button><button data-view="top">ด้านบน</button><button data-view="side">ด้านข้าง</button></div><div class="hint">สีเขียว = ใส่ได้ • สีแดง = ชน/ล้น</div></div>
 <script>console.warn('Scripts "build/three.js" and "build/three.min.js" are deprecated with r150+, and will be removed with r160. Please use ES Modules or alternatives: https://threejs.org/docs/index.html#manual/en/introduction/Installation'),
@@ -86,7 +88,7 @@ renderer.domElement.style.touchAction='none';
 
 const grp=new THREE.Group(); scene.add(grp);
 const P={};
-['ol','ow','odp','wt','s1','s2','s3','sd','od','mx','my','mz','rot','mod','plate','cw','ch','ct','bs','bt','bh','bd'].forEach(k=>P[k]=$(k));
+['ol','ow','odp','wt','s1','s2','s3','sd','od','mx','my','mz','rot','mod','plate','cw','ch','ct','bs','bt','bh','bd','bdia','bpost'].forEach(k=>P[k]=$(k));
 const MODS={A:[25,21,22,'แบบ A (ซ้อน 3 ชั้น)'],C:[36,31,11,'แบบ C′ (PCB เดียว)']};
 function dims(){let m=P.mod.value; let d=m==='X'?[+P.cw.value,+P.ch.value,+P.ct.value]:MODS[m].slice(0,3); if(P.rot.checked) d=[d[1],d[0],d[2]]; return d;}
 function mat(c,o=1){return new THREE.MeshStandardMaterial({color:c,transparent:o<1,opacity:o,roughness:.6,metalness:.05,depthWrite:o>=1});}
@@ -101,7 +103,9 @@ function state(){
   if(P.s1.value==='dbl'){sw.push({b:[-33.75,33.75,-22.5,22.5,-od,0],t:'ปลั๊กคู่',k:'out'});}
   else [P.s1,P.s2,P.s3].forEach((el,i)=>{const v=el.value,cx=xs[i];if(v==='sw')sw.push({b:[cx-11.25,cx+11.25,-22.5,22.5,-sd,0],t:'สวิตช์',k:'sw'});if(v==='out')sw.push({b:[cx-11.25,cx+11.25,-22.5,22.5,-od,0],t:'ปลั๊ก',k:'out'});});
   const bs=+P.bs.value/2, bt=+P.bt.value, bh=Math.min(+P.bh.value,W), bd=Math.min(+P.bd.value,D);
-  [-1,1].forEach(sg=>{const x0=sg*(L/2-bt), x1=sg*L/2; sw.push({b:[Math.min(x0,x1),Math.max(x0,x1),-bh/2,bh/2,-bd,0],t:'แผ่นยึดน็อต',k:'boss',hx:sg*bs,bt,bh,bd});});
+  const br=+P.bdia.value/2, post=P.bpost.checked;
+  [-1,1].forEach(sg=>{const x0=sg*(L/2-bt), x1=sg*L/2; sw.push({b:[Math.min(x0,x1),Math.max(x0,x1),-bh/2,bh/2,-bd,0],t:'แผ่นยึดน็อต',k:'boss',hx:sg*bs,bt,bh,bd});
+    if(post) sw.push({b:[sg*bs-br,sg*bs+br,-br,br,-D,-bd],k:'post',hx:sg*bs,r:br,len:D-bd,z0:-bd});});
   return {T,L,W,D,sd,od,mw,mh,mt,mx,my,mz,mod,sw};
 }
 function check(s){
@@ -123,8 +127,9 @@ function build(){
   // plate
   if(P.plate.checked){const pl=boxMesh(+P.ol.value,+P.ow.value,3,0xffffff,.35);pl.position.set(0,0,1.5);grp.add(pl);}
   // switches
+  s.sw.filter(d=>d.k==='post').forEach(d=>{const c=new THREE.Mesh(new THREE.CylinderGeometry(d.r,d.r,d.len,20),mat(0xbdbdbd,.95));c.rotation.x=Math.PI/2;c.position.set(d.hx,0,d.z0-d.len/2);grp.add(c);});
   s.sw.filter(d=>d.k==='boss').forEach(d=>{const b=d.b;const m=boxMesh(b[1]-b[0],d.bh,d.bd,0xbdbdbd,.95);m.position.set((b[0]+b[1])/2,0,-d.bd/2);grp.add(m);const h=new THREE.Mesh(new THREE.CylinderGeometry(1.6,1.6,d.bd+0.5,12),mat(0x555555,1));h.rotation.x=Math.PI/2;h.position.set(d.hx,0,-d.bd/2);grp.add(h);});
-  s.sw.filter(d=>d.k!=='boss').forEach(d=>{const b=d.b,w=b[1]-b[0],dep=-b[4],cx=(b[0]+b[1])/2;const m=boxMesh(w,45,dep,d.k==='out'?0xeceff1:0xfafafa,.95);m.position.set(cx,0,-dep/2);grp.add(m);
+  s.sw.filter(d=>d.k!=='boss'&&d.k!=='post').forEach(d=>{const b=d.b,w=b[1]-b[0],dep=-b[4],cx=(b[0]+b[1])/2;const m=boxMesh(w,45,dep,d.k==='out'?0xeceff1:0xfafafa,.95);m.position.set(cx,0,-dep/2);grp.add(m);
     if(P.plate.checked){const r=boxMesh(w-2.5,40,3,0xe0e0e0,1);r.position.set(cx,0,4.5);grp.add(r);
       if(d.k==='out'){const n=w>40?2:1;for(let j=0;j<n;j++){const ox=cx+(n===2?(j?16:-16):0);[[-4,4],[4,4],[0,-6]].forEach(p=>{const h=boxMesh(1.6,4.5,1,0x333333,1);h.position.set(ox+p[0],p[1],6.3);grp.add(h);});}}}
     const lb=label(d.t,'#555');lb.position.set(cx,-30,-dep/2);grp.add(lb);});
@@ -133,7 +138,7 @@ function build(){
   const mm=boxMesh(s.mw,s.mh,s.mt,ok?0x2e7d32:0xd32f2f,.9); mm.position.set(s.mx,s.my,-s.D+s.mz+s.mt/2); grp.add(mm);
   // wires
   const wcol=[0x8d6e3f,0x1565c0,0x2e7d32,0x222222,0xd32f2f,0x64b5f6];
-  wcol.forEach((c,i)=>{const cyl=new THREE.Mesh(new THREE.CylinderGeometry(1.1,1.1,14,10),mat(c));cyl.rotation.z=Math.PI/2;cyl.position.set(s.mx-s.mw/2-7,s.my-s.mh/2+3+i*(s.mh-6)/5,-s.D+s.mz+Math.min(3,s.mt/2));grp.add(cyl);});
+  wcol.forEach((c,i)=>{const cyl=new THREE.Mesh(new THREE.CylinderGeometry(1.1,1.1,14,10),mat(c));cyl.rotation.z=Math.PI/2;cyl.position.set(s.mx<0?s.mx+s.mw/2+7:s.mx-s.mw/2-7,s.my-s.mh/2+3+i*(s.mh-6)/5,-s.D+s.mz+Math.min(3,s.mt/2));grp.add(cyl);});
   const lb=label(P.mod.value==='X'?'โมดูล':MODS[P.mod.value][3],ok?'#1b5e20':'#b71c1c');lb.position.set(s.mx,s.my+s.mh/2+8,-s.D+s.mz+s.mt);grp.add(lb);
   // status
   const st=$('status');
