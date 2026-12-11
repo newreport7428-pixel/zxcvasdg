@@ -1,0 +1,41 @@
+Ref,Qty,Part,Value/Model,Package,Note
+U1,1,WiFi MCU module,ESP32-C3-MINI-1-N4,13.2x16.6x2.4mm,antenna at board edge
+U2,1,LDO 3.3V 600mA,AP2112K-3.3TRG1,SOT-23-5,
+U3,1,AC-input optocoupler,TLP290(GB),SO-4,wall switch sense
+U4,1,Zero-cross opto-triac 600V,MOC3063S-TA1,SMD-6,IFT 5mA
+U5,1,Offline buck switcher,LNK3206D (alt KP3310SGA / BP2525),SO-8C,5V ~200mA
+Q1,1,TRIAC 600V 1A,BT134W-600 (alt Z0109MN),SOT-223,load <=150W recommended
+F1,1,Fuse slow-blow,T2A 250V,SMD 2410,main fuse on L
+RF1,1,Fusible resistor,10R 1W,MELF/2512,PSU input
+RF2,1,Fusible resistor,100R 0.5W,1206/2010,SW-1 output protection
+RV1,1,SMD varistor,CU4032K275G2 275VAC,4032,L-N surge
+D1,1,Rectifier,S1M 1000V 1A,SMA,half-wave
+D2,1,Fast diode,US1J 600V 1A,SMA,buck freewheel
+D3,1,Diode,1N4148W,SOD-123,feedback sample
+D4,1,Schottky,1N5819HW,SOD-123,USB 5V pad isolation
+L1,1,Inductor,1mH 0.1A,drum 6x8mm,input pi filter
+L2,1,Inductor,1mH >=0.4A,drum 8x10mm,buck
+C1,1,Electrolytic,2.2uF 400V,6.3x11mm,lay flat
+C2,1,Electrolytic,2.2uF 400V,6.3x11mm,lay flat
+C3,1,Electrolytic/polymer,470uF 6.3V,6.3x7mm,5V bulk for WiFi peaks
+C4,1,MLCC,10uF 10V,0805,5V
+C5,1,MLCC,100nF 50V,0603,LNK BP
+C6,1,MLCC,10uF 25V,0805,LNK feedback
+C7,1,MLCC,22uF 10V,0805,3V3
+C8,1,MLCC,100nF,0603,3V3 decoupling
+C9,1,MLCC,1uF,0603,switch input filter
+C10,1,MLCC,1uF,0603,EN delay
+C11,1,MLCC,10uF 10V,0805,ESP32 3V3 pin
+R1,1,Resistor,220R,0603,MOC3063 LED
+R2,1,Resistor,360R,0805,TRIAC gate series
+R3,1,Resistor,330R,0805,TRIAC gate-MT1
+R4-R6,3,Resistor,68k 1%,1206,AC sense chain (must be 1206)
+R7,1,Resistor,47k,0603,GPIO4 pull-up
+R8,1,Resistor,10k,0603,EN pull-up
+R9,1,Resistor,10k,0603,GPIO2 strapping pull-up
+R10,1,Resistor,1k,0603,status LED
+RFB,1,Resistor,3.0k 1%,0603,set 5V (tune)
+RBIAS,1,Resistor,2.0k 1%,0603,
+LED1,1,LED,green,0603,GPIO8 active low
+W1-W6,6,Wire pigtail,0.75mm2 15cm,,L N SW-1 SW-2 LAMP-L LAMP-N
+-,1,Insulation,clear heat-shrink 40mm + conformal coating,,
